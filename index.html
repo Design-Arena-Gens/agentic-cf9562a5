@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ddfghjjnnmkk Generator</title>
+  <meta name="description" content="Playful keyboard-mash and pronounceable string generator" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='0.9em' font-size='90'>???</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="page">
+    <header class="header">
+      <h1 class="title">Ddfghjjnnmkk</h1>
+      <div class="header-actions">
+        <button id="themeToggle" class="btn btn-ghost" aria-label="Toggle theme">??</button>
+        <a class="btn btn-ghost" href="https://agentic-cf9562a5.vercel.app" target="_blank" rel="noopener">Prod ?</a>
+      </div>
+    </header>
+
+    <main class="card">
+      <p class="subtitle">Generate delightful keyboard mashes or pronounceable strings. Copy with one click.</p>
+
+      <form id="controls" class="controls" autocomplete="off">
+        <div class="row">
+          <label class="field">
+            <span class="label">Mode</span>
+            <select id="mode" class="input">
+              <option value="mash">Keyboard mash</option>
+              <option value="pronounce">Pronounceable</option>
+              <option value="uuid">UUID-like</option>
+            </select>
+          </label>
+          <label class="field">
+            <span class="label">Length</span>
+            <input id="length" class="input" type="number" min="4" max="64" value="12" />
+          </label>
+        </div>
+        <div class="row">
+          <label class="checkbox">
+            <input id="includeNumbers" type="checkbox" checked />
+            <span>Include numbers</span>
+          </label>
+          <label class="checkbox">
+            <input id="includeSymbols" type="checkbox" />
+            <span>Include symbols</span>
+          </label>
+          <label class="checkbox">
+            <input id="titleCase" type="checkbox" />
+            <span>Title case</span>
+          </label>
+        </div>
+        <div class="row">
+          <button id="generate" type="button" class="btn btn-primary">Generate</button>
+          <button id="copy" type="button" class="btn" disabled>Copy</button>
+        </div>
+      </form>
+
+      <output id="result" class="result" aria-live="polite" tabindex="0"></output>
+    </main>
+
+    <footer class="footer">
+      <span>Built for Vercel ? Zero backend</span>
+    </footer>
+  </div>
+
+  <script src="/script.js" defer></script>
+</body>
+</html>
